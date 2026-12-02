@@ -25,3 +25,7 @@ docs/
 
 # Messy input files
 *.input
+
+# folders
+build/
+inputs/
