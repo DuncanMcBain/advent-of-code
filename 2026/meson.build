@@ -1,4 +1,4 @@
-days = []
+days = ['day01']
 
 foreach d: days
   executable(d, d + '.d',
